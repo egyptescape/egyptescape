@@ -82,11 +82,48 @@ img,video,iframe{max-width:100%}
 .founder-card{max-width:850px;margin:0 auto;display:flex;align-items:center;gap:26px;padding:30px;border:1px solid #dce6ef;border-radius:22px;background:#fff;box-shadow:0 12px 35px rgba(20,45,70,.08)}
 .founder-mark{flex:0 0 104px;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#0d3557,#187b83);color:#fff;font-size:30px;font-weight:800;letter-spacing:1px}
 .founder-copy h3{margin:0 0 7px;color:#123653;font-size:25px}.founder-role{color:#0b7a80;font-weight:700;margin-bottom:12px}.founder-copy p{color:#536579;line-height:1.9;margin:0}
-@media(max-width:600px){.founder-card{padding:22px;gap:16px;align-items:flex-start}.founder-mark{flex-basis:72px;width:72px;height:72px;font-size:22px}.founder-copy h3{font-size:21px}}
-</style>
+
 <style>
-#travel-tools .tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}#travel-tools .contact-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}#travel-tools .contact-panel h3{margin-top:0;color:var(--navy)}#travel-tools .tool-result{margin-top:16px;padding:14px;border-radius:12px;background:#fbf8f0;color:#17243a !important;opacity:1 !important;min-height:55px;white-space:pre-line;font-weight:500}
-#travel-tools .tool-result *{color:#17243a !important;opacity:1 !important}#travel-tools .tool-result ol{padding-inline-start:22px;margin:8px 0}#travel-tools .packing-list{display:grid;gap:8px;margin-top:14px}#travel-tools .packing-list label{display:flex;gap:9px;align-items:center;padding:10px 12px;border-radius:9px;background:#f1f5fb;color:#102a50 !important;font-weight:600;line-height:1.6}#travel-tools .packing-list label span{color:#102a50 !important;opacity:1 !important}#travel-tools .packing-list label input{flex:0 0 18px}#travel-tools .packing-list input{width:18px;height:18px;accent-color:var(--blue)}#travel-tools .packing-progress{display:flex;justify-content:space-between;margin-top:12px;color:var(--muted);font-size:13px}#travel-tools .fine-print{font-size:12px;color:var(--muted);margin-bottom:0}@media(max-width:760px){#travel-tools .tool-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.founder-card{padding:22px;gap:16px;align-items:flex-start}.founder-mark{flex-basis:72px;width:72px;height:72px;font-size:22px}.founder-copy h3{font-size:21px}}
+
+/* Improve trip planner descriptions */
+#travel-tools .contact-panel > p {
+  color: #243b5a !important;
+  opacity: 1 !important;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.9;
+}
+
+#travel-tools .contact-panel > p:not(.fine-print) {
+  background: #f2f6fc;
+  border-inline-start: 4px solid #e6b94f;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+#travel-tools .contact-panel .fine-print {
+  color: #52627a !important;
+  opacity: 1 !important;
+  font-size: 13px;
+}
+
+/* Trip planner layout */
+#travel-tools .tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#travel-tools .contact-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+#travel-tools .contact-panel h3{margin-top:0;color:var(--navy)}
+#travel-tools .tool-result{margin-top:16px;padding:14px;border-radius:12px;background:#fbf8f0;color:#17243a !important;opacity:1 !important;min-height:55px;white-space:pre-line;font-weight:500}
+#travel-tools .tool-result *{color:#17243a !important;opacity:1 !important}
+#travel-tools .tool-result ol{padding-inline-start:22px;margin:8px 0}
+#travel-tools .packing-list{display:grid;gap:8px;margin-top:14px}
+#travel-tools .packing-list label{display:flex;gap:9px;align-items:center;padding:10px 12px;border-radius:9px;background:#f1f5fb;color:#102a50 !important;font-weight:600;line-height:1.6}
+#travel-tools .packing-list label span{color:#102a50 !important;opacity:1 !important}
+#travel-tools .packing-list label input{flex:0 0 18px}
+#travel-tools .packing-list input{width:18px;height:18px;accent-color:var(--blue)}
+#travel-tools .packing-progress{display:flex;justify-content:space-between;margin-top:12px;color:var(--muted);font-size:13px}
+#travel-tools .fine-print{font-size:12px;color:#52627a !important;opacity:1 !important;margin-bottom:0}
+
+@media(max-width:760px){#travel-tools .tool-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
